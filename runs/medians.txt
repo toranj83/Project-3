@@ -1,0 +1,12 @@
+q1 completed=200.00 elapsed_ms=253.32 full_elapsed_ms=262.67 throughput=789.52 mean_queue_ms=5.94 mean_resource_ms=0.24 mean_commit_wait_ms=7.82 reads=61.00 bad_reads=0.00 max_readers=1.00 max_queue=1.00
+w1 completed=80.00 elapsed_ms=1668.59 full_elapsed_ms=1668.60 throughput=47.95 mean_queue_ms=157.58 mean_resource_ms=0.01 mean_commit_wait_ms=0.00 reads=0.00 bad_reads=0.00 max_readers=0.00 max_queue=4.00
+w4 completed=80.00 elapsed_ms=560.37 full_elapsed_ms=560.38 throughput=142.76 mean_queue_ms=50.58 mean_resource_ms=6.63 mean_commit_wait_ms=0.01 reads=0.00 bad_reads=0.00 max_readers=0.00 max_queue=4.00
+w8 completed=80.00 elapsed_ms=563.07 full_elapsed_ms=563.07 throughput=142.08 mean_queue_ms=47.94 mean_resource_ms=32.75 mean_commit_wait_ms=0.01 reads=0.00 bad_reads=0.00 max_readers=0.00 max_queue=4.00
+gpu1 completed=36.00 elapsed_ms=1295.97 full_elapsed_ms=1305.43 throughput=27.78 mean_queue_ms=195.72 mean_resource_ms=215.97 mean_commit_wait_ms=6.58 reads=347.00 bad_reads=0.00 max_readers=1.00 max_queue=4.00
+gpu2 completed=36.00 elapsed_ms=650.23 full_elapsed_ms=659.76 throughput=55.37 mean_queue_ms=100.56 mean_resource_ms=89.44 mean_commit_wait_ms=6.71 reads=173.00 bad_reads=0.00 max_readers=1.00 max_queue=4.00
+cpu16 completed=36.00 elapsed_ms=1298.26 full_elapsed_ms=1307.62 throughput=27.73 mean_queue_ms=196.29 mean_resource_ms=216.53 mean_commit_wait_ms=6.99 reads=344.00 bad_reads=0.00 max_readers=1.00 max_queue=4.00
+mixed completed=60.00 elapsed_ms=914.07 full_elapsed_ms=920.01 throughput=65.64 mean_queue_ms=89.66 mean_resource_ms=59.46 mean_commit_wait_ms=1.65 reads=470.00 bad_reads=0.00 max_readers=3.00 max_queue=4.00 light_resource_ms=29.14 heavy_resource_ms=76.70
+global15 completed=60.00 elapsed_ms=1153.36 full_elapsed_ms=1233.85 throughput=52.02 mean_queue_ms=123.02 mean_resource_ms=8.76 mean_commit_wait_ms=87.06 reads=77.00 bad_reads=0.00 max_readers=1.00 max_queue=4.00
+rw15 completed=60.00 elapsed_ms=894.30 full_elapsed_ms=912.71 throughput=67.09 mean_queue_ms=91.78 mean_resource_ms=54.28 mean_commit_wait_ms=7.91 reads=300.00 bad_reads=0.00 max_readers=6.00 max_queue=4.00
+global0 completed=60.00 elapsed_ms=877.61 full_elapsed_ms=880.16 throughput=68.37 mean_queue_ms=89.36 mean_resource_ms=61.20 mean_commit_wait_ms=0.02 reads=2157.00 bad_reads=0.00 max_readers=1.00 max_queue=4.00
+rw0 completed=60.00 elapsed_ms=906.57 full_elapsed_ms=908.71 throughput=66.18 mean_queue_ms=90.19 mean_resource_ms=60.49 mean_commit_wait_ms=0.05 reads=2241.00 bad_reads=0.00 max_readers=4.00 max_queue=4.00
